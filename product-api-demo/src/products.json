@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "UltraBook Pro 15",
+    "category": "electronics",
+    "price": 1299,
+    "brand": "TechCorp",
+    "inStock": true
+  },
+  {
+    "id": 2,
+    "name": "Wireless Noise-Canceling Headphones",
+    "category": "electronics",
+    "price": 249,
+    "brand": "SoundWave",
+    "inStock": true
+  },
+  {
+    "id": 3,
+    "name": "Ergonomic Office Chair",
+    "category": "furniture",
+    "price": 399,
+    "brand": "ComfortPlus",
+    "inStock": true
+  },
+  {
+    "id": 4,
+    "name": "Smart Coffee Maker",
+    "category": "appliances",
+    "price": 159,
+    "brand": "BrewMaster",
+    "inStock": false
+  },
+  {
+    "id": 5,
+    "name": "Bamboo Bookshelf",
+    "category": "furniture",
+    "price": 189,
+    "brand": "EcoHome",
+    "inStock": true
+  },
+  {
+    "id": 6,
+    "name": "4K Gaming Monitor 27\"",
+    "category": "electronics",
+    "price": 549,
+    "brand": "PixelPro",
+    "inStock": true
+  },
+  {
+    "id": 7,
+    "name": "Stainless Steel Blender",
+    "category": "appliances",
+    "price": 89,
+    "brand": "KitchenMaster",
+    "inStock": true
+  },
+  {
+    "id": 8,
+    "name": "Standing Desk Converter",
+    "category": "furniture",
+    "price": 299,
+    "brand": "WorkWell",
+    "inStock": true
+  },
+  {
+    "id": 9,
+    "name": "Mechanical Keyboard RGB",
+    "category": "electronics",
+    "price": 129,
+    "brand": "TypeMaster",
+    "inStock": false
+  },
+  {
+    "id": 10,
+    "name": "Air Purifier Pro",
+    "category": "appliances",
+    "price": 279,
+    "brand": "CleanAir",
+    "inStock": true
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "name": "product-api-demo",
+  "version": "1.0.0",
+  "description": "GitButler + Gerrit stacked commits demo - Product Catalog API",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node src/test.js"
+  },
+  "keywords": ["gitbutler", "gerrit", "demo", "stacked-commits"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
